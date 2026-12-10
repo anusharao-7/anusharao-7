@@ -1,14 +1,69 @@
-# Anusha A Rao
+# Hi, I'm Anusha A Rao 👋
 
-Java backend developer (B.E. in AI & ML, 2026). I build REST APIs with Spring Boot, Spring Security (JWT, role-based access) and MySQL/PostgreSQL, plus React/TypeScript front ends.
+### Java Backend Developer | Spring Boot | REST APIs | React
 
-## Projects
-- **Subscription & Billing Management System**: Spring Boot, MySQL, JWT/RBAC, React/TypeScript, JUnit/Mockito (5-member capstone team at Infosys)
-- **[EchoSnap](https://github.com/anusharao-7/EchoSnap)**: misinformation-checking tool in Python and Streamlit. Top 25 national finalist, TruthTell Hackathon (IndiaAI Mission / MeitY). [Live demo](https://echosnap.streamlit.app/)
-- **[PriorityAI](https://github.com/anusharao-7/priority-ai)**: feature-prioritization web app in React, TypeScript and Tailwind. [Live](https://priority-ai.netlify.app)
+B.E. in Artificial Intelligence & Machine Learning (2026) and currently a Systems Engineer at Infosys.
 
-## Tech
-Java · Spring Boot · Spring Security · Spring Data JPA · Hibernate · Python · SQL · React · TypeScript · MySQL · PostgreSQL · JUnit · Mockito · Git
+I enjoy building practical software applications, developing backend services, working with databases, and creating clean user interfaces.
 
-## Contact
-[LinkedIn](https://www.linkedin.com/in/anusha-rao-aiml) · anusha.rao.in@gmail.com
+My primary focus is Java backend development, with experience across full-stack and AI/ML projects.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Subscription & Billing Management System
+**Java · Spring Boot · MySQL · React · TypeScript · JUnit · Mockito**
+
+A collaborative full-stack capstone project developed by a five-member team during my Infosys internship.
+
+- Worked on application features across the billing management workflow.
+- Developed backend and frontend functionality.
+- Used JUnit and Mockito for testing.
+
+### 2. EchoSnap
+**Python · Streamlit**
+
+A misinformation-checking application that helps users examine claims using relevant news information.
+
+🏆 Top 25 National Finalist — TruthTell Hackathon.
+
+### 3. PriorityAI
+**React · TypeScript · Tailwind CSS**
+
+A web application for feature prioritization, helping organize and evaluate product features.
+
+---
+
+## 🛠️ Technical Skills
+
+**Languages:** Java, Python, SQL, JavaScript, TypeScript
+
+**Backend:** Spring Boot, Spring Data JPA, Hibernate, REST APIs
+
+**Frontend:** React, HTML, CSS, Tailwind CSS
+
+**Databases:** MySQL, PostgreSQL
+
+**Testing:** JUnit, Mockito, Postman
+
+**Tools:** Git, GitHub, Maven
+
+---
+
+## 🏆 Achievement
+
+Top 25 National Finalist — TruthTell Hackathon, selected from 5,611 participating teams.
+
+---
+
+## 🔗 Connect With Me
+
+- 🌐 [Portfolio](https://anusha-portfolio-lime.vercel.app/)
+- 💼 [LinkedIn](https://linkedin.com/in/anusha-rao-aiml)
+- 💻 [GitHub](https://github.com/anusharao-7)
+- 📧 [Email](mailto:anusha.rao.in@gmail.com)
+
+---
+
+*Always learning, building, and improving.*
